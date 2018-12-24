@@ -1,1 +1,1 @@
-# The ${boiler} Templating Language
+# The Boiler Templating Language
