@@ -11,10 +11,10 @@ a good ${noun1}, must be in want of a ${noun2}.
 We'll complete our template using this map, displayed here in JSON:
 ```
 {
-	"adverb": "accidentally",
-	"adjective": "cowardly",
-	"noun1": "toothpaste",
-	"noun2": "surprise"
+    "adverb": "accidentally",
+    "adjective": "cowardly",
+    "noun1": "toothpaste",
+    "noun2": "surprise"
 }
 ```
 
