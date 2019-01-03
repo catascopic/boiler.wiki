@@ -52,13 +52,19 @@ Look at this ${item1}, which pairs nicely with this ${item2}!
 @{end}
 ```
 
-
 # set
-Sets the value of a variable.  Like in Python, there are no scopes defined by if blocks or for loops.  Scopes are only  separated by templates.
-
+Sets the value of a variable.  Like in Python, there are no scopes defined by if blocks or for loops.  Scopes are only  separated by templates.  (That is, when calling another template with the `template` function, setting variables in the called template won't affect the template calling it.)
 ```
 @{set a = 1, b = 2}
 @{set c = "hello"}
 @{set d = true}
 @{set e, f, g = [4, 5, 6]}
+```
+
+# print
+For debugging purposes.  Prints the result of the expression to the console or other logging device.
+```
+@{if !item.type}
+@{print 'help, we have an undefined ' + item}
+{@end}
 ```
