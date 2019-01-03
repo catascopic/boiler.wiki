@@ -1,6 +1,6 @@
-Instruction tags go inside `@{`...`}` and affect the control flow of the template.  By themselves, they do not print anything.
+Instruction tags go inside `@{`...`}` and affect the control flow of the template.  By themselves, instruction tags do not render anything.
 
-If an instruction tag is on a line by itself, any whitespace on that line (including the newline at the end) will not be rendered when evaluating the template.
+If an instruction tag is on a line by itself, any whitespace on that line (including the newline at the end) will not be rendered.
 
 # if, else if, else
 
