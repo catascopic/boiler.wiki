@@ -66,5 +66,5 @@ For debugging purposes.  Prints the result of the expression to the console or o
 ```
 @{if !item.type}
 @{print 'help, we have an undefined ' + item}
-{@end}
+@{end}
 ```
