@@ -36,6 +36,10 @@ Returns the largest numeric value in a sequence.  This method accepts either a s
 
 Returns the absolute value of a numeric value.
 
+### `sqrt(num)`
+
+Returns the square root of a numeric value.  Always returns a floating-point value.
+
 ## Iteration Functions
 
 ### `range(stop)` or `range(start, stop, step?)`
